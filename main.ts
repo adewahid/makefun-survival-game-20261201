@@ -1,3 +1,22 @@
+// Frostpine — Survive the Long Night: the entry program for
+// best-survival-game-20261130-2200 (make.fun).
+//
+// The game is this directory's game/ folder: plain static files a desktop
+// browser loads offline (game/index.html and its ES modules, no library and
+// no network request), and this program hands it in. It copies game/ and
+// screenshots/ from beside this file to /output and writes
+// /output/dossier.json, the summary the judge reads, with the vendored
+// make.fun library. The game itself is a complete original survival game:
+// a ranger gathers wood, stone and berries in a pine valley, builds a
+// campfire and a shelter, eats to keep hunger at bay, and survives five
+// nights while wolves hunt in the dark. Screenshots in screenshots/ are
+// real renders of the game's own code: day gathering, night with wolves
+// at the campfire, camp built at dusk, and the title screen.
+//
+// Serve it locally with `node serve.ts`, then open http://localhost:8080.
+// Outside the grader, MAKEFUN_OUTPUT_DIR stands in for /output:
+//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
